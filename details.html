@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minecraft Details | SpeedyMace</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="index.html">SPEEDY<span>MACE</span></a>
+    <nav><a href="store.html">Store</a></nav>
+  </header>
+
+  <main class="container narrow">
+    <section class="panel">
+      <h1>YOUR <span>MINECRAFT DETAILS</span></h1>
+      <div id="selected-product" class="order-summary"></div>
+
+      <form id="details-form">
+        <label>Minecraft Username / Gamertag</label>
+        <input id="username" type="text" maxlength="32"
+          placeholder="Enter your Minecraft name" required>
+
+        <label>Choose Edition</label>
+        <select id="edition" required>
+          <option value="">Select Edition</option>
+          <option value="Java">Java Edition</option>
+          <option value="Bedrock">Bedrock Edition</option>
+        </select>
+
+        <p class="hint">Bedrock players: enter your exact Xbox gamertag.</p>
+
+        <button class="btn full" type="submit">CONTINUE TO PAYMENT</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>© 2026 SpeedyMace Store</footer>
+  <script src="products.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
