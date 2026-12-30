@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Payment | SpeedyMace</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="index.html">SPEEDY<span>MACE</span></a>
+    <nav><a href="store.html">Store</a></nav>
+  </header>
+
+  <main class="container narrow">
+    <section class="panel">
+      <h1>PAYMENT <span>PROOF</span></h1>
+      <div id="payment-summary" class="order-summary"></div>
+
+      <h3>Choose Payment Method</h3>
+      <div class="payment-box">
+        <label class="payment-option">
+          <input type="radio" name="method" value="JazzCash" required>
+          JazzCash
+        </label>
+        <p>Account Name: YOUR ACCOUNT NAME</p>
+        <p>Account Number: YOUR JAZZCASH NUMBER</p>
+      </div>
+
+      <div class="payment-box">
+        <label class="payment-option">
+          <input type="radio" name="method" value="Easypaisa" required>
+          Easypaisa
+        </label>
+        <p>Account Name: YOUR ACCOUNT NAME</p>
+        <p>Account Number: YOUR EASYPAISA NUMBER</p>
+      </div>
+
+      <form id="payment-form">
+        <label>Transaction ID</label>
+        <input id="transaction-id" type="text"
+          placeholder="Enter transaction ID" required>
+
+        <label>Upload Payment Screenshot</label>
+        <input id="proof" type="file"
+          accept="image/png,image/jpeg,image/webp" required>
+
+        <p class="hint">Only PNG, JPG or WEBP images. Maximum 5 MB.</p>
+
+        <button class="btn full" type="submit">SUBMIT ORDER</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>© 2026 SpeedyMace Store</footer>
+  <script src="products.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
