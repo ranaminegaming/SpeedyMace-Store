@@ -4,11 +4,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090909">
   <title>Payment | SpeedyMace Store</title>
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
 
+<body>
   <header class="header">
     <a class="logo" href="index.html">SPEEDY<span>MACE</span></a>
     <nav>
@@ -25,44 +26,67 @@
 
       <h3>Choose Payment Method</h3>
 
+      <!-- JazzCash -->
       <div class="payment-box">
         <label class="payment-option">
-          <input type="radio" name="method" value="JazzCash" required>
-          JazzCash
+          <input
+            type="radio"
+            name="method"
+            value="JazzCash"
+            checked
+            required
+          >
+          <strong>JazzCash</strong>
         </label>
-        <p>Account Name: YOUR ACCOUNT NAME</p>
-        <p>Account Number: YOUR JAZZCASH NUMBER</p>
+
+        <p><strong>Account Name:</strong> Waqas Ahmed</p>
+        <p><strong>Account Number:</strong> 03036257654</p>
+
+        <p class="hint">
+          Please send the exact order amount to this JazzCash account.
+        </p>
       </div>
 
-      <div class="payment-box">
+      <!-- Easypaisa unavailable -->
+      <div class="payment-box" style="opacity:0.55;">
         <label class="payment-option">
-          <input type="radio" name="method" value="Easypaisa" required>
-          Easypaisa
+          <input
+            type="radio"
+            name="method"
+            value="Easypaisa"
+            disabled
+          >
+          <strong>Easypaisa</strong>
         </label>
-        <p>Account Name: YOUR ACCOUNT NAME</p>
-        <p>Account Number: YOUR EASYPAISA NUMBER</p>
+
+        <p><strong>Status:</strong> Not Available</p>
+        <p>Easypaisa payments are currently unavailable.</p>
       </div>
 
+      <!-- Payment form -->
       <form id="payment-form">
 
         <label for="transaction-id">Transaction ID</label>
         <input
           id="transaction-id"
+          name="transactionId"
           type="text"
-          placeholder="Enter transaction ID"
+          placeholder="Enter JazzCash transaction ID"
+          maxlength="100"
           required
         >
 
         <label for="proof">Upload Payment Screenshot</label>
         <input
           id="proof"
+          name="proof"
           type="file"
           accept="image/png,image/jpeg,image/webp"
           required
         >
 
         <p class="hint">
-          Only PNG, JPG or WEBP images. Maximum 5 MB.
+          Only PNG, JPG or WEBP images. Maximum file size: 5 MB.
         </p>
 
         <button class="btn full" type="submit">
@@ -71,11 +95,16 @@
 
       </form>
 
+      <p class="hint">
+        Your order will remain pending until payment is manually verified.
+      </p>
+
     </section>
   </main>
 
   <footer>© 2026 SpeedyMace Store</footer>
 
+  <!-- Keep this script order -->
   <script src="config.js"></script>
   <script src="products.js"></script>
   <script src="app.js"></script>
